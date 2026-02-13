@@ -1,0 +1,33 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend (Python / FastAPI)
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+backend/.env
+backend/.venv
+*.db
+backend/*.db
+
+# Frontend (Next.js)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+frontend/.vercel
+*.tsbuildinfo
+frontend/next-env.d.ts
+
+# IDE / misc
+.idea/
+.vscode/
+*.log
+.env
+.env.local
+.env.*.local
